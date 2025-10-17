@@ -4,41 +4,34 @@ export const navItems = [
     href: "/",
   },
   {
-    name: "Tentang Kami",
+    name: "TENTANG KAMI",
     subitems: [
-      {
-        name: "PROFILE SEKOLAH",
-        subitems: [
-          { name: "VISI & MISI", href: "/programa" },
-          { name: "FASILITAS", href: "/programaa" },
-          { name: "GURU & STAFF", href: "/programaaa" },
-        ],
-      },
-      { name: "Program B", href: "/programb" },
-      { name: "Program C", href: "/programc" },
+      { name: "VISI & MISI", href: "/programa" },
+      { name: "FASILITAS", href: "/programaa" },
+      { name: "GURU & STAFF", href: "/programaaa" },
     ],
   },
   {
-    name: "Program",
+    name: "PROGRAM",
     subitems: [
       {
-        name: "Program A",
+        name: "PROGRAM PEMBELAJARAN",
         subitems: [
-          { name: "VISI & MISI", href: "/programa" },
-          { name: "FASILITAS", href: "/programaa" },
-          { name: "GURU & STAFF", href: "/programaaa" },
+          { name: "TAMAN KANAK", href: "/tk" },
+          { name: "SEKOLAH DASAR", href: "/sd" },
+          { name: "SEKOLAH MENENGAH PERTAMA", href: "/smp" },
         ],
       },
-      { name: "Program B", href: "/programb" },
-      { name: "Program C", href: "/programc" },
+      { name: "AKTIVITAS SEKOLAH", href: "/activity" },
+      { name: "KURIKULUM & METODE BELAJAR", href: "/curriculum" },
     ],
   },
   {
-    name: "Pendaftaran",
+    name: "PENDAFTARAN",
     href: "/regist",
   },
   {
-    name: "Hubungi Kami",
+    name: "HUBUNGI KAMI",
     href: "/contact",
   },
 ];
